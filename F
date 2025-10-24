@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soap's Rēsh-1</title>
+  <style>
+    body {
+      background-color: #0a0a0a;
+      color: #d4b3ff;
+      font-family: "Roboto Mono", monospace;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .container {
+      border: 1px solid #6a00ff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px #6a00ff;
+      display: inline-block;
+      width: 90%;
+      max-width: 500px;
+    }
+
+    .btn {
+      background: #6a00ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      box-shadow: 0 0 15px #9b5cff;
+    }
+
+    input {
+      background-color: #1a1a1a;
+      border: 1px solid #6a00ff;
+      border-radius: 5px;
+      color: #d4b3ff;
+      padding: 8px;
+      width: 80%;
+      margin-top: 10px;
+    }
+
+    h1 {
+      color: #b366ff;
+    }
+
+    .lock {
+      color: #ff69b4;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Soap's Rēsh-1</h1>
+    <p class="lock">🔒 CLASSIFIED INFORMATION</p>
+    <p>> FOUNDATION SECURE NETWORK</p>
+    <p>Authentication required. Insert credentials.</p>
+    <button class="btn">PUBLIC ACCESS</button>
+    <br><br>
+    <input type="text" placeholder="Enter access code">
+    <br>
+    <button class="btn">AUTHENTICATE</button>
+  </div>
+</body>
+</html>
