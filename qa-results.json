@@ -1,0 +1,85 @@
+{
+  "320x740": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "360x780": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "390x844": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "mobile_menu_open": true,
+  "mobile_community_hash": "#community-details",
+  "mobile_menu_closed_after_click": true,
+  "414x896": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "768x1024": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "1024x800": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "1100x900": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "none"
+  },
+  "1101x900": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "block"
+  },
+  "1280x800": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "block"
+  },
+  "1536x1024": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "block"
+  },
+  "pixel_comparison": {
+    "identical": true,
+    "nonidentical_pixels": 0,
+    "mean_channel_difference": 0.0
+  },
+  "role_modal_open": true,
+  "17_roles": 17,
+  "search_one_role": true,
+  "factions_count": 4,
+  "factions_tab_selected": "true",
+  "link_count": 14,
+  "static_asset_loaded": true,
+  "1920x1080": {
+    "js_errors": [],
+    "overflow": false,
+    "broken_images": [],
+    "stage_display": "block"
+  },
+  "animated_pfp_orbit": true,
+  "animated_mobile_pfp_orbit": true
+}

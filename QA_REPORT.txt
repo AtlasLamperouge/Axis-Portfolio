@@ -1,0 +1,50 @@
+AXIS PORTFOLIO — BROWSER QA REPORT
+2026-10-22
+===============================
+Reference: assets/reference-desktop.png, 1536 × 1024 pixels
+
+STATIC DESKTOP PIXEL TEST
+Pixel-accurate at 1536 × 1024, Chrome headless, scale 1, animation/reduced-motion disabled:
+- Exact match: YES
+- Different pixels: 0
+- Mean per-channel difference: 0.0
+Note: This exactness comes from showing the reference image directly, not from
+rebuilding its typography, card artwork and icons as independent DOM elements.
+The interactive overlay is HTML. The PFP animation is separate and changes pixels.
+
+RESPONSIVE BROWSER VIEWPORT TESTS
+- 320x740: overflow=False, JavaScript errors=0, broken images=0
+- 360x780: overflow=False, JavaScript errors=0, broken images=0
+- 390x844: overflow=False, JavaScript errors=0, broken images=0
+- 414x896: overflow=False, JavaScript errors=0, broken images=0
+- 768x1024: overflow=False, JavaScript errors=0, broken images=0
+- 1024x800: overflow=False, JavaScript errors=0, broken images=0
+- 1100x900: overflow=False, JavaScript errors=0, broken images=0
+- 1101x900: overflow=False, JavaScript errors=0, broken images=0
+- 1280x800: overflow=False, JavaScript errors=0, broken images=0
+- 1536x1024: overflow=False, JavaScript errors=0, broken images=0
+- 1920x1080: overflow=False, JavaScript errors=0, broken images=0
+
+FUNCTIONAL TESTS
+- 17 retired moderation/administration roles displayed: PASS
+- Search roles for Site-457 returns one entry: PASS
+- Role dialog open/close: PASS
+- Four faction entries: PASS
+- Clicking faction panel selects faction tab: PASS
+- Mobile menu open and closes after navigation: PASS
+- Community anchor on mobile: PASS (#community-details)
+- Desktop and mobile PFP decoration computed transform changes over time: PASS
+- Reference artwork loads locally: PASS
+
+HONEST SCOPE / LIMITATIONS
+- Desktop visual exactness applies to one STATIC reference viewport.
+- Other desktop widths proportionally scale the reference picture.
+- Below 1101px, a responsive, editable HTML/CSS mobile layout is used; no supplied
+  original mobile reference exists for a pixel-for-pixel comparison.
+- PFP light and orbital animations were constructed as CSS motion; the original
+  external animated decoration file was not available.
+- The included Luau file has NOT been executed in Roblox Studio. Image asset IDs
+  must be uploaded/set manually. The Lua version is a separate native recreation,
+  not a web page, and is not certified pixel-for-pixel identical.
+- Local `assets/*.mp4` videos are included, but streaming codec behavior depends
+  on the client browser.

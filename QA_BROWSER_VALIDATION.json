@@ -1,0 +1,69 @@
+{
+  "320x740": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": false,
+    "mobile_native_visible": true,
+    "home_to_projects": true
+  },
+  "390x844": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": false,
+    "mobile_native_visible": true,
+    "home_to_projects": true
+  },
+  "768x1024": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": false,
+    "mobile_native_visible": true,
+    "home_to_projects": true
+  },
+  "1100x900": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": false,
+    "mobile_native_visible": true,
+    "home_to_projects": true
+  },
+  "1101x900": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": true,
+    "mobile_native_visible": false,
+    "home_to_projects": true
+  },
+  "1280x800": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": true,
+    "mobile_native_visible": false,
+    "home_to_projects": true
+  },
+  "1536x1024": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": true,
+    "mobile_native_visible": false,
+    "home_to_projects": true,
+    "filter_visible_count": 1,
+    "map_modal_open": true,
+    "map_modal_escape": true
+  },
+  "1920x1080": {
+    "no_js_errors": true,
+    "no_failed_requests": true,
+    "no_horizontal_overflow": true,
+    "desktop_reference_visible": true,
+    "mobile_native_visible": false,
+    "home_to_projects": true
+  }
+}

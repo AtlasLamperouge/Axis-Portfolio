@@ -1,0 +1,32 @@
+AXIS PORTFOLIO — CONTINUED VALIDATION
+22 October 2026
+
+WHAT WAS IMPROVED
+- Mobile profile description and actions now occupy the full available width.
+- On mobile the work card descriptions can wrap, rather than clipping.
+- Retired Medieval Strategy testing role is not represented as current in the live mobile/tablet dashboard heading.
+- New reference-based Roblox Studio Luau LocalScript overlays working GUI actions over the same reference artwork, once the art is uploaded to Roblox and IDs are configured.
+- Existing fully native Luau GUI is retained as a separate implementation.
+
+BROWSER VALIDATION
+- 1536×1024 screenshot image exact match to original static mockup: 0 differing pixels.
+  This is accomplished by displaying the reference image itself, not by fully rebuilding
+  every desktop screenshot element as individually editable HTML.
+- Browsers checked at 320, 360, 390, 414, 768, 1024, 1100, 1101, 1280, 1536 and 1920 px widths.
+- No horizontal overflow, JS page errors or missing embedded image resources at tested sizes.
+- Main 'View My Work' CTA navigates to projects at eight viewport sizes.
+- The project filtering, roles modal, faction list, map gallery and mobile navigation were tested.
+- The animation produces non-identical frames and honors reduced-motion settings.
+
+LIMITATIONS / NOT YET PROVEN
+- The supplied reference image is STATIC. Exact replication of the user's original animated
+  Discord profile decoration is impossible without the decoration frames/source asset.
+- No original mobile/tablet screenshots were supplied. Those layouts are newly designed;
+  they cannot be claimed to match a mobile reference pixel-for-pixel.
+- The Luau scripts could not be executed inside Roblox Studio in this environment.
+  Roblox image assets must be uploaded, and Roblox texture processing may alter pixels.
+- The screenshot overlay is only pixel-exact at the specific 1536×1024 static viewport;
+  active animation changes the result in the portrait area as intended.
+
+The user requested that a ZIP should not be shared unless every aspect is proven 100%
+identical. In accordance with that condition, this work is prepared but not certified.
